@@ -1,0 +1,14 @@
+.title { -fx-font-size: 16px; -fx-font-weight: bold; }
+.phase { -fx-font-size: 13px; -fx-opacity: 0.8; }
+.timer { -fx-font-size: 56px; -fx-font-weight: bold; }
+.root { -fx-accent: #3b82f6; } /* optional brand color */
+
+/* Quick visual cue at session end */
+.flash {
+    -fx-background-color: rgba(255, 215, 0, 0.25); /* soft gold highlight */
+    -fx-background-insets: 0;
+}
+
+/* Progress ring theme (uses -fx-text-base-color and -fx-accent if present) */
+.ring-track { -fx-stroke: -fx-text-base-color; -fx-opacity: 0.15; }
+.ring-arc   { -fx-stroke: -fx-accent; }

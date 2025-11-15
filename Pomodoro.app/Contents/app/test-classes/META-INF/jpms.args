@@ -1,0 +1,4 @@
+--patch-module
+com.pomodoro=_
+--add-reads
+com.pomodoro=ALL-UNNAMED

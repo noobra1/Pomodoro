@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import com.pomodoro.util.ProgressRing?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:id="root"
+            fx:controller="com.pomodoro.controller.MainController">
+
+    <top>
+        <HBox spacing="10" alignment="CENTER_LEFT" BorderPane.alignment="CENTER">
+            <children>
+                <Label fx:id="titleLabel" text="Pomodoro App" styleClass="title"/>
+                <Pane HBox.hgrow="ALWAYS"/>
+                <Label fx:id="phaseLabel" text="Work" styleClass="phase"/>
+                <Label text="|" opacity="0.5"/>
+                <Label fx:id="cycleLabel" text="0/4" styleClass="phase"/>
+                <Button text="Theme" />
+                <Button text="Test Sound" onAction="#onTestSound"/>
+            </children>
+            <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+        </HBox>
+    </top>
+
+    <center>
+        <StackPane alignment="CENTER">
+            <children>
+                <ProgressRing fx:id="progressRing"/>
+                <Label fx:id="timerLabel" text="25:00" styleClass="timer"/>
+            </children>
+        </StackPane>
+    </center>
+
+    <bottom>
+        <HBox alignment="CENTER" spacing="12">
+            <children>
+                <Button fx:id="startBtn" text="Start" onAction="#onStart"/>
+                <Button fx:id="pauseBtn" text="Pause" onAction="#onPause"/>
+                <Button fx:id="resetBtn" text="Reset" onAction="#onReset"/>
+                <Button fx:id="themeBtn" text="Dark" onAction="#onToggleTheme"/>
+                <Button text="Settings" onAction="#onOpenSettings"/>
+            </children>
+            <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+        </HBox>
+    </bottom>
+</BorderPane>
